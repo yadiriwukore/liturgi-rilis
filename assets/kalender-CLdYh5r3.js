@@ -1,0 +1,1 @@
+export{a as tanggalPanjang}from"./kalender-ytT8CaZg.js";
