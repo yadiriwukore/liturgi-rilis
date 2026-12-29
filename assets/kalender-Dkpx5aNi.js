@@ -1,0 +1,1 @@
+export{s as tanggalPanjang}from"./kalender-DjnoTfcL.js";
