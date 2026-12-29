@@ -1,0 +1,1 @@
+export{t as tiruTampilan}from"./tiru-Ce3AJu2M.js";
