@@ -1,1 +1,0 @@
-export{t as tiruTampilan}from"./tiru-9FN2Mazk.js";
