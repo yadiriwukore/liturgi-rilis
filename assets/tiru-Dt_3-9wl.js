@@ -1,1 +1,0 @@
-export{t as tiruTampilan}from"./tiru-BMWLId3C.js";
