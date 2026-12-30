@@ -1,0 +1,1 @@
+export{i as buatCetak}from"./tataletak-Cxd3d8So.js";
