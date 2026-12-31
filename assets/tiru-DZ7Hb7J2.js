@@ -1,0 +1,1 @@
+export{t as tiruTampilan}from"./tiru-Dvs5v-r2.js";
