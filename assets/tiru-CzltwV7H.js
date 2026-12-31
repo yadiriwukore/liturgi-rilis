@@ -1,0 +1,1 @@
+export{t as tiruTampilan}from"./tiru-BPM5Luz3.js";
