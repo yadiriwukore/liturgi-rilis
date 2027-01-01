@@ -1,0 +1,1 @@
+export{t as tiruTampilan}from"./tiru-CkTP-wv5.js";
