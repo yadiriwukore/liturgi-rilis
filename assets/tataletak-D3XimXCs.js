@@ -1,1 +1,0 @@
-export{i as buatCetak}from"./tataletak-D5xnDYLN.js";
