@@ -1,1 +1,0 @@
-export{t as tiruTampilan}from"./tiru-BB-2VGX2.js";
