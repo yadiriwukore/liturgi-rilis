@@ -1,0 +1,1 @@
+export{t as tiruTampilan}from"./tiru-CNd_PKM5.js";
