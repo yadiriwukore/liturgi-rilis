@@ -1,1 +1,0 @@
-export{t as tiruTampilan}from"./tiru-DF_NjXrv.js";
