@@ -1,1 +1,0 @@
-export{i as buatCetak}from"./tataletak-C70-fiBN.js";
