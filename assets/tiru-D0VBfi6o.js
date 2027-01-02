@@ -1,0 +1,1 @@
+export{t as tiruTampilan}from"./tiru-C_-Sn19I.js";
