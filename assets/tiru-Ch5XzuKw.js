@@ -1,1 +1,0 @@
-export{t as tiruTampilan}from"./tiru-DzS0tf98.js";
