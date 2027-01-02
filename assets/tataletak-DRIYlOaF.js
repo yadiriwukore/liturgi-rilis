@@ -1,1 +1,0 @@
-export{i as buatCetak}from"./tataletak-D2eVSea6.js";
